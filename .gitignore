@@ -1,0 +1,44 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+env/
+.venv/
+
+# Streamlit / application files
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Mac and Windows files
+.DS_Store
+Thumbs.db
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local config
+*.local
+
+# Environment variables
+.env
+
+# Secret files
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.swp
+*~
